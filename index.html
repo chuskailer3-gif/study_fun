@@ -1,24 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="CSS/style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Research Dashboard</title>
+	<link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
-    <div class="wrap">
-        <div class="word" aria-label="skialler">
-            <span>s</span>
-            <span>k</span>
-            <span>i</span>
-            <span>a</span>
-            <span>l</span>
-            <span>e</span>
-            <span>r</span>
-        </div>
-    </div>
+	<div class="app" id="app">
+		<aside class="sidebar" id="sidebar">
+			<div class="brand">Studious<span class="accent">Lab</span></div>
+			<nav class="nav">
+				<button class="nav-item active">Overview</button>
+				<button class="nav-item">Experiments</button>
+				<button class="nav-item">Datasets</button>
+				<button class="nav-item">Analysis</button>
+				<button class="nav-item">Settings</button>
+			</nav>
+			<div class="sidebar-footer">
+				<button id="themeToggle" class="theme-toggle" aria-pressed="false">🌿 Toggle Theme</button>
+			</div>
+		</aside>
 
-    <script src="JS/script.js"></script>
+		<main class="main">
+			<header class="topbar">
+				<button id="menuBtn" class="menu-btn" aria-label="Toggle menu">☰</button>
+				<h1 class="title">Overview</h1>
+				<div class="spacer"></div>
+				<div class="profile">
+					<div class="avatar">N</div>
+					<div class="meta">
+						<div class="name">Nick</div>
+						<div class="role">Researcher</div>
+					</div>
+				</div>
+			</header>
+
+			<section class="content">
+				<div class="grid">
+					<div class="card">
+						<div class="card-head">Active Projects</div>
+						<div class="card-body large">8</div>
+					</div>
+					<div class="card">
+						<div class="card-head">Pending Jobs</div>
+						<div class="card-body large">3</div>
+					</div>
+					<div class="card">
+						<div class="card-head">Datasets</div>
+						<div class="card-body large">24</div>
+					</div>
+					<div class="card chart-card">
+						<div class="card-head">Throughput</div>
+						<div class="card-body">
+							<div class="bar-chart" id="barChart" aria-hidden="true"></div>
+						</div>
+					</div>
+				</div>
+
+				<div class="panel">
+					<div class="panel-left">
+						<div class="card full">
+							<div class="card-head">Recent Experiments</div>
+							<table class="table">
+								<thead><tr><th>Name</th><th>Status</th><th>Owner</th><th>Updated</th></tr></thead>
+								<tbody>
+									<tr><td>Alpha test</td><td class="status ok">Complete</td><td>Anna</td><td>2d</td></tr>
+									<tr><td>Beam scan</td><td class="status warn">Running</td><td>Marcus</td><td>3h</td></tr>
+									<tr><td>Spectra</td><td class="status err">Failed</td><td>Priya</td><td>1d</td></tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+					<div class="panel-right">
+						<div class="card small">
+							<div class="card-head">Quick Notes</div>
+							<div class="card-body">Save important observations here.</div>
+						</div>
+						<div class="card small">
+							<div class="card-head">Actions</div>
+							<div class="card-body">
+								<button class="btn primary">New Experiment</button>
+								<button class="btn">Upload Data</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<footer class="footer">© 2026 Studious Lab</footer>
+		</main>
+	</div>
+
+	<script src="JS/script.js"></script>
 </body>
 </html>
+
